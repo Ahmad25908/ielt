@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-socketio
+requests
+python-dotenv
+python-multipart
